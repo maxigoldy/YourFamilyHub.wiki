@@ -1,1 +1,5 @@
-Welcome to the YourFamilyHub wiki!
+_A complete family organization platform that runs entirely on your local network. Manage tasks, plan meals, organize movie nights, create polls, and track MotoGP events - all without any external app._
+
+## What is YourFamilyHub?
+
+YourFamilyHub is an innovative self-hosted family organization platform designed to seamlessly integrate into your local network, offering comprehensive tools for managing family activities privately. It provides a robust set of features including task management, allowing you to create, assign, and keep track of family tasks efficiently. The Movie Night feature offers a collaborative watchlist complete with ratings and reviews, enhancing your entertainment planning. Create engaging polls with the option of a lucky wheel for random selection and effortlessly plan family meals up to two weeks in advance with the Diner Planning feature. MotoGP enthusiasts can import and monitor race schedules to keep up with exciting events. With Network Links, access to local network services is just a click away. User Management enables family member accounts with customizable admin controls, ensuring a tailored experience. Best of all, the platform operates entirely locally, safeguarding your data without relying on external dependencies.
