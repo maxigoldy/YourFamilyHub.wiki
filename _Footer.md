@@ -1,1 +1,1 @@
-Made with ❤️ by Maxi Goldmann. Discontinued in Jan 2026.
+Made with ❤️ by Maxi Goldmann. Project has been discontinued in Jan 2026.
