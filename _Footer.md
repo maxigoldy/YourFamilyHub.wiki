@@ -1,0 +1,1 @@
+Made with ❤️ by Maxi Goldmann. Discontinued in Jan 2026.
