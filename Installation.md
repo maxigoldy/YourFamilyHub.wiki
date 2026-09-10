@@ -1,4 +1,4 @@
-## Linux
+# Linux
 
 Prerequisites
 
@@ -207,7 +207,7 @@ To restore:
 ``sudo cp /path/to/backup/YourFamilyHub-backup-YYYYMMDD.db /var/www/YourFamilyHub/data.json``
 ``sudo chown www-data:www-data /var/www/YourFamilyHub/data.json``
 
-# Start the service
+## Start the service
 `sudo systemctl start YourFamilyHub`
 
 ### Troubleshooting
@@ -243,7 +243,7 @@ Start development server (frontend)
 Start backend server (in another terminal)
 `node server/server.js`
 
-## Windows
+# Windows
 
 Requirements: [Node.js 18+, npm](https://nodejs.org/en/download/), [git](https://gitforwindows.org/)
 Manual
@@ -264,7 +264,7 @@ Automatic
 
     Run start.sh with GIT Bash: bash start.sh
 
-## MacOS
+# MacOS
 
 Requirements: [Node.js 18+, npm](https://nodejs.org/en/download/), [git](https://gitforwindows.org/)
 Manual
